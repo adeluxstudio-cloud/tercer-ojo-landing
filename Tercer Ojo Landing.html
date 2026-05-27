@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tercer Ojo Producciones — Dirección, cinematografía & postproducción</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Neutros */
+    --ink:#0a0a0d;
+    --ink-2:#121217;
+    --ink-3:#1c1c24;
+    --cream:#f3eee5;
+    --cream-2:#e7e0d2;
+    --line:rgba(243,238,229,.10);
+    --line-strong:rgba(243,238,229,.22);
+
+    /* Brand — rojo Tercer Ojo */
+    --red:#e10b1c;
+    --red-bright:#ff2a3d;
+    --red-deep:#8a0815;
+    --red-soft:#ff6b78;
+    --brand-grad: linear-gradient(95deg, #ff2a3d 0%, #e10b1c 48%, #8a0815 100%);
+    --brand-grad-soft: linear-gradient(95deg, #ff6b78 0%, #ff2a3d 48%, #c8102e 100%);
+  }
+
+  html,body{background:var(--ink);color:var(--cream);}
+  body{font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased;}
+
+  /* ── Tipografía ────────────────────────────── */
+  .font-display{font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:"opsz" 96;letter-spacing:-0.025em;font-weight:500;}
+  .font-serif-i{font-family:'Instrument Serif',serif;font-style:italic;letter-spacing:-0.01em;font-weight:400;}
+  .font-mono-label{font-family:'Manrope',sans-serif;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;font-size:11px;}
+
+  /* ── Acentos brand ─────────────────────────── */
+  .accent-grad{background:var(--brand-grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .accent-grad-soft{background:var(--brand-grad-soft);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .brand-grad-bg{background:var(--brand-grad);}
+  .text-cream{color:var(--cream);}
+  .text-cream-dim{color:rgba(243,238,229,.62);}
+  .text-cream-faint{color:rgba(243,238,229,.4);}
+  .bg-ink{background:var(--ink);} .bg-ink-2{background:var(--ink-2);} .bg-ink-3{background:var(--ink-3);}
+  .bg-cream{background:var(--cream);color:var(--ink);}
+  .border-line{border-color:var(--line);} .border-line-strong{border-color:var(--line-strong);}
+
+  /* ── Nav ───────────────────────────────────── */
+  .nav-glass{backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);background:rgba(10,10,13,.55);border-bottom:1px solid var(--line);}
+
+  /* ── Buttons ───────────────────────────────── */
+  .btn-primary{background:var(--cream);color:var(--ink);transition:transform .25s, background .25s;}
+  .btn-primary:hover{background:#fff;transform:translateY(-1px);}
+  .btn-ghost{border:1px solid var(--line-strong);color:var(--cream);transition:border-color .25s, background .25s;}
+  .btn-ghost:hover{border-color:rgba(243,238,229,.45);background:rgba(243,238,229,.04);}
+  .btn-red{background:var(--red);color:var(--cream);transition:background .25s, transform .25s, box-shadow .25s;}
+  .btn-red:hover{background:var(--red-bright);transform:translateY(-1px);box-shadow:0 12px 32px -10px rgba(225,11,28,.55);}
+
+  /* ── Labels & tags ─────────────────────────── */
+  .sec-index{font-family:'Manrope',sans-serif;font-weight:500;letter-spacing:.1em;font-size:11px;color:rgba(243,238,229,.45);text-transform:uppercase;}
+  .tag{font-family:'Manrope',sans-serif;font-weight:500;letter-spacing:.16em;font-size:10px;text-transform:uppercase;color:rgba(243,238,229,.55);}
+  .tag-red{color:var(--red-bright);}
+
+  /* ── Section header ────────────────────────── */
+  .hr-fancy{display:grid;grid-template-columns:auto 1fr auto;gap:1.5rem;align-items:center;}
+  .hr-fancy .line{height:1px;background:var(--line);}
+
+  /* ── Big numbers ───────────────────────────── */
+  .big-num{font-family:'Bricolage Grotesque',sans-serif;font-weight:500;letter-spacing:-0.04em;line-height:.9;}
+
+  /* ── Step number gigante ───────────────────── */
+  .step-num{font-family:'Bricolage Grotesque',sans-serif;font-weight:300;font-size:96px;line-height:.85;color:rgba(243,238,229,.18);}
+
+  /* ── Service card ──────────────────────────── */
+  .svc-card{transition:transform .6s cubic-bezier(.2,.7,.2,1), border-color .3s, background .3s;}
+  .svc-card:hover{transform:translateY(-4px);border-color:var(--line-strong);background:#16161e;}
+  .svc-card:hover .svc-arrow{transform:translate(4px,-4px);color:var(--red-bright);}
+  .svc-arrow{transition:transform .4s cubic-bezier(.2,.7,.2,1), color .3s;}
+
+  /* ── Placeholder rayado ────────────────────── */
+  .placeholder{
+    background:
+      linear-gradient(135deg, rgba(255,255,255,.04), rgba(255,255,255,.01)),
+      repeating-linear-gradient(45deg, rgba(243,238,229,.06) 0 2px, transparent 2px 14px);
+    border:1px solid var(--line);
+  }
+  .placeholder.red{
+    background:
+      linear-gradient(135deg, rgba(225,11,28,.18), rgba(225,11,28,.04)),
+      repeating-linear-gradient(45deg, rgba(225,11,28,.10) 0 2px, transparent 2px 14px);
+    border:1px solid rgba(225,11,28,.25);
+  }
+  .placeholder.warm{
+    background:
+      linear-gradient(135deg, rgba(255,107,120,.15), rgba(138,8,21,.05)),
+      repeating-linear-gradient(45deg, rgba(255,107,120,.08) 0 2px, transparent 2px 14px);
+    border:1px solid rgba(255,107,120,.18);
+  }
+  .placeholder.deep{
+    background:
+      linear-gradient(135deg, rgba(138,8,21,.35), rgba(10,10,13,.6)),
+      repeating-linear-gradient(45deg, rgba(225,11,28,.06) 0 2px, transparent 2px 14px);
+    border:1px solid rgba(138,8,21,.4);
+  }
+
+  /* ── Marquee ───────────────────────────────── */
+  @keyframes scroll-x{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .marquee-track{animation:scroll-x 55s linear infinite;}
+  .marquee-wrap:hover .marquee-track{animation-play-state:paused;}
+
+  /* ── Reveal on scroll ──────────────────────── */
+  [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1);}
+  [data-reveal].in{opacity:1;transform:none;}
+
+  /* ── Grain ─────────────────────────────────── */
+  .grain{position:relative;}
+  .grain::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;mix-blend-mode:overlay;z-index:1;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/></svg>");
+  }
+
+  /* ── Link underline ────────────────────────── */
+  .link-hover{position:relative;display:inline-block;}
+  .link-hover::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.6,0,.2,1);}
+  .link-hover:hover::after{transform:scaleX(1);transform-origin:left;}
+
+  /* ── CTA arrow ─────────────────────────────── */
+  .cta-arrow{display:inline-flex;align-items:center;gap:.55rem;}
+  .cta-arrow svg{transition:transform .4s cubic-bezier(.2,.7,.2,1);}
+  .cta-arrow:hover svg{transform:translateX(6px);}
+
+  /* ── Pulse dot ─────────────────────────────── */
+  @keyframes pulse-red{0%,100%{box-shadow:0 0 0 0 rgba(225,11,28,.55);}50%{box-shadow:0 0 0 10px rgba(225,11,28,0);}}
+  .pulse-dot{animation:pulse-red 2.2s ease-out infinite;}
+
+  /* ── Hexagonal hero motif (logo abstracto agrandado) ─ */
+  @keyframes spin-slow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+  .hex-rotate{animation:spin-slow 80s linear infinite;}
+
+  /* ── Video card ────────────────────────────── */
+  .video-frame{position:relative;overflow:hidden;border-radius:1rem;border:1px solid var(--line);}
+  .video-frame video{display:block;width:100%;height:100%;object-fit:cover;}
+  .video-frame .scrim{position:absolute;inset:0;background:linear-gradient(to top, rgba(10,10,13,.96) 0%, rgba(10,10,13,.4) 45%, rgba(10,10,13,.15) 100%);pointer-events:none;}
+  .play-pill{display:inline-flex;align-items:center;gap:.55rem;padding:.55rem 1rem;border-radius:999px;background:rgba(243,238,229,.10);border:1px solid var(--line-strong);backdrop-filter:blur(8px);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:background .25s, border-color .25s;}
+  .play-pill:hover{background:rgba(225,11,28,.85);border-color:rgba(225,11,28,.85);color:var(--cream);}
+
+  /* ── Scroll cue ────────────────────────────── */
+  @keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+  .scroll-cue{animation:nudge 2.2s ease-in-out infinite;}
+
+  /* ── Misc ──────────────────────────────────── */
+  ::selection{background:var(--red);color:var(--cream);}
+  html{scroll-behavior:smooth;}
+
+  /* Hide native video controls bar but keep accessible click */
+  video::-webkit-media-controls-start-playback-button{display:none;}
+</style>
+</head>
+<body class="overflow-x-hidden">
+
+<!-- ════════════════════════════════════════════════════════ NAV -->
+<header class="fixed top-0 inset-x-0 z-50 nav-glass">
+  <div class="max-w-[1400px] mx-auto px-5 lg:px-10 h-[72px] flex items-center justify-between">
+    <a href="#top" class="inline-flex items-center gap-2.5 group">
+      <!-- Hex mark SVG, inline -->
+      <svg width="30" height="30" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <g stroke="#e10b1c" stroke-width="3" fill="none">
+          <polygon points="50,8 88,30 88,70 50,92 12,70 12,30" />
+          <polygon points="50,22 76,36 76,64 50,78 24,64 24,36" />
+          <polygon points="50,36 64,42 64,58 50,64 36,58 36,42" />
+        </g>
+        <circle cx="50" cy="50" r="6" fill="#e10b1c"/>
+        <circle cx="50" cy="50" r="2" fill="#0a0a0d"/>
+      </svg>
+      <span class="font-display text-[17px] tracking-[-0.02em] leading-none">
+        Tercer Ojo<span class="font-serif-i accent-grad text-[18px] ml-0.5">.producciones</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-[13px] text-cream-dim">
+      <a href="#trabajo" class="link-hover hover:text-cream">Trabajo</a>
+      <a href="#servicios" class="link-hover hover:text-cream">Servicios</a>
+      <a href="#proceso" class="link-hover hover:text-cream">Proceso</a>
+      <a href="#contacto" class="link-hover hover:text-cream">Contacto</a>
+    </nav>
+    <a href="#contacto" class="btn-red rounded-full px-4 py-2 text-[12px] font-semibold tracking-wide cta-arrow">
+      Cotizar
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════════════════ HERO -->
+<section id="top" class="relative grain pt-32 lg:pt-40 pb-20 lg:pb-28 overflow-hidden">
+  <!-- Decoración: hex rotando lento, lejos, fantasmal -->
+  <div class="hidden lg:block absolute -right-[180px] top-[60px] w-[640px] h-[640px] pointer-events-none opacity-[0.18]">
+    <div class="hex-rotate w-full h-full">
+      <svg viewBox="0 0 200 200" fill="none" class="w-full h-full">
+        <g stroke="#e10b1c" stroke-width="0.8" fill="none">
+          <polygon points="100,8 175,52 175,148 100,192 25,148 25,52" />
+          <polygon points="100,28 158,62 158,138 100,172 42,138 42,62" />
+          <polygon points="100,48 140,72 140,128 100,152 60,128 60,72" />
+          <polygon points="100,68 122,82 122,118 100,132 78,118 78,82" />
+        </g>
+        <circle cx="100" cy="100" r="6" fill="#e10b1c"/>
+        <circle cx="100" cy="100" r="2" fill="#0a0a0d"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="relative z-10 max-w-[1400px] mx-auto px-5 lg:px-10">
+    <!-- Meta strip -->
+    <div class="flex flex-wrap items-center justify-between gap-4 mb-10 lg:mb-14" data-reveal>
+      <div class="flex items-center gap-3">
+        <span class="font-mono-label text-cream-faint">Tercer Ojo® · Est. 2024</span>
+      </div>
+      <span class="font-mono-label text-cream-faint hidden sm:inline">Dirección · Cinematografía · Postproducción</span>
+      <span class="font-mono-label text-cream-faint hidden md:inline">Colombia · Disponible</span>
+    </div>
+
+    <!-- Pulse + disponible -->
+    <div class="flex items-center gap-3 mb-7 lg:mb-10" data-reveal style="transition-delay:.1s">
+      <span class="relative inline-flex w-2 h-2 rounded-full bg-[#e10b1c] pulse-dot"></span>
+      <span class="font-mono-label text-cream-dim">Recibiendo proyectos · Temporada 2026</span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-6 lg:gap-10 items-end">
+      <!-- H1 — dos líneas, más contenido -->
+      <h1 class="col-span-12 lg:col-span-8 font-display leading-[0.92]" style="font-size:clamp(44px, 7vw, 116px);" data-reveal style="transition-delay:.15s">
+        Historias que se <span class="font-serif-i accent-grad">ven</span><br/>
+        antes de <span class="font-serif-i accent-grad-soft">contarse</span>.
+      </h1>
+      <!-- Bajada + CTAs -->
+      <div class="col-span-12 lg:col-span-4 lg:pb-3" data-reveal style="transition-delay:.3s">
+        <p class="text-[14px] leading-relaxed text-cream-dim mb-6 max-w-[340px]">
+          Casa de dirección y postproducción. Videoclips, marcas y proyectos con <span class="font-serif-i text-[#ff2a3d]">mirada</span> propia.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#trabajo" class="btn-primary rounded-full px-5 py-3 text-[13px] font-semibold cta-arrow">
+            Ver el detrás
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contacto" class="btn-ghost rounded-full px-5 py-3 text-[13px] font-semibold">
+            Cotizar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats row — compactas, una sola fila en desktop -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-6 mt-14 lg:mt-20 pt-8 border-t border-line" data-reveal style="transition-delay:.4s">
+      <div>
+        <div class="big-num text-[clamp(32px,3.6vw,52px)] text-cream">12<span class="font-serif-i accent-grad text-[clamp(20px,2vw,28px)] align-top">+</span></div>
+        <div class="font-mono-label text-cream-faint mt-1.5">Videoclips</div>
+      </div>
+      <div>
+        <div class="big-num text-[clamp(32px,3.6vw,52px)] text-cream">4K</div>
+        <div class="font-mono-label text-cream-faint mt-1.5">Captura · DJI</div>
+      </div>
+      <div>
+        <div class="big-num text-[clamp(32px,3.6vw,52px)] text-cream">3<span class="font-serif-i accent-grad text-[clamp(20px,2vw,28px)] align-top">–</span>15</div>
+        <div class="font-mono-label text-cream-faint mt-1.5">Días por entrega</div>
+      </div>
+      <div>
+        <div class="big-num text-[clamp(32px,3.6vw,52px)] text-cream">100<span class="font-serif-i accent-grad text-[clamp(20px,2vw,28px)] align-top">%</span></div>
+        <div class="font-mono-label text-cream-faint mt-1.5">Post in-house</div>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="flex justify-center mt-12 lg:mt-16">
+      <div class="scroll-cue text-cream-faint flex flex-col items-center gap-2">
+        <span class="font-mono-label">desliza</span>
+        <svg width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 1v20M1 15l6 6 6-6"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ MARQUEE -->
+<div class="marquee-wrap relative py-7 border-y border-line overflow-hidden">
+  <div class="marquee-track flex whitespace-nowrap gap-12 font-display text-[clamp(36px,5vw,72px)] tracking-[-0.025em]">
+    <!-- Pasada 1 -->
+    <span class="flex items-center gap-12 px-6">
+      <span>Videoclips</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Cinematografía</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span class="font-serif-i accent-grad-soft">Color</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Drone &amp; aéreas</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Foto fija</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span class="font-serif-i accent-grad-soft">Eventos</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Diseño gráfico</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Landing pages</span>
+      <span class="font-serif-i accent-grad">•</span>
+    </span>
+    <!-- Pasada 2 -->
+    <span class="flex items-center gap-12 px-6" aria-hidden="true">
+      <span>Videoclips</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Cinematografía</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span class="font-serif-i accent-grad-soft">Color</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Drone &amp; aéreas</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Foto fija</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span class="font-serif-i accent-grad-soft">Eventos</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Diseño gráfico</span>
+      <span class="font-serif-i accent-grad">•</span>
+      <span>Landing pages</span>
+      <span class="font-serif-i accent-grad">•</span>
+    </span>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════ TRABAJO / BTS DESTACADO -->
+<section id="trabajo" class="relative py-24 lg:py-32 overflow-hidden">
+  <div class="max-w-[1400px] mx-auto px-5 lg:px-10">
+    <div class="hr-fancy mb-14 lg:mb-20" data-reveal>
+      <span class="sec-index">— 01 / Trabajo</span>
+      <span class="line"></span>
+      <span class="sec-index">Esto hacemos</span>
+    </div>
+
+    <!-- Hero piece: BTS Reel -->
+    <div class="mb-10 lg:mb-14" data-reveal>
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="tag tag-red">[ Pieza destacada · BTS ]</span>
+            <span class="tag">— 2026</span>
+          </div>
+          <h2 class="font-display leading-[0.95] text-cream" style="font-size:clamp(38px, 5.6vw, 88px);">
+            Detrás de la <span class="font-serif-i accent-grad">cámara</span>,<br/>
+            ahí pasa todo.
+          </h2>
+        </div>
+        <p class="max-w-[360px] text-cream-dim text-[14px] leading-relaxed">
+          Un recorte de nuestras producciones recientes — la luz, los gestos, el set armándose. Esto es lo que hacemos en una semana de rodaje.
+        </p>
+      </div>
+
+      <!-- Video BTS -->
+      <div class="video-frame group" style="aspect-ratio: 16 / 9;">
+        <video id="bts-video" src="assets/bts.mp4" muted loop playsinline preload="metadata" poster=""></video>
+        <div class="scrim"></div>
+        <!-- Top tags -->
+        <div class="absolute top-5 left-5 right-5 flex items-center justify-between z-10">
+          <span class="tag bg-black/40 backdrop-blur-sm px-3 py-1.5 rounded-full border border-line-strong">[ Detrás de cámaras · 2026 ]</span>
+          <span class="tag bg-black/40 backdrop-blur-sm px-3 py-1.5 rounded-full border border-line-strong">[ Reel oficial ]</span>
+        </div>
+        <!-- Bottom content -->
+        <div class="absolute bottom-0 left-0 right-0 p-6 lg:p-10 z-10">
+          <div class="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <div class="font-mono-label text-cream-faint mb-2">Behind the scenes — &amp; what we do</div>
+              <div class="font-display text-cream leading-[0.95]" style="font-size:clamp(28px, 4.2vw, 64px);">
+                Dirección · <span class="font-serif-i accent-grad">cine</span> · color · drone
+              </div>
+            </div>
+            <button id="bts-play" class="play-pill" aria-label="Reproducir BTS">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><polygon points="2,1 11,6 2,11"/></svg>
+              <span id="bts-play-label">Reproducir</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <p class="text-cream-faint text-[12px] mt-4 font-mono-label">Pasa el cursor para escuchar · Click en el botón para activar audio</p>
+    </div>
+
+    <!-- Grid asimétrico de piezas -->
+    <div class="grid grid-cols-12 gap-4 lg:gap-6 mt-20">
+
+      <!-- Santoto drone (col-7) — aspect-video, video completo sin recortes -->
+      <article class="col-span-12 lg:col-span-7 video-frame relative" style="aspect-ratio: 16 / 9;" data-reveal>
+        <video id="santoto-video" src="assets/santoto.mp4" autoplay muted loop playsinline preload="metadata" class="absolute inset-0"></video>
+        <div class="absolute inset-0 z-10" style="background:linear-gradient(to top, rgba(10,10,13,.92) 0%, rgba(10,10,13,.20) 55%, rgba(10,10,13,.05) 100%)"></div>
+        <!-- Top tags -->
+        <div class="absolute top-4 left-4 right-4 sm:top-5 sm:left-6 sm:right-6 flex items-center justify-between z-20">
+          <span class="sec-index bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-full border border-line-strong">05 · aéreas</span>
+          <span class="tag bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-full border border-line-strong">[ DJI / fotogrametría ]</span>
+        </div>
+        <!-- Bottom content -->
+        <div class="absolute bottom-0 left-0 right-0 p-5 sm:p-7 lg:p-9 z-20">
+          <h3 class="font-display leading-[0.95] text-cream" style="font-size:clamp(26px, 3.6vw, 56px);">
+            Santoto <span class="font-serif-i accent-grad">desde el aire</span>.
+          </h3>
+          <p class="text-cream-dim text-[12px] sm:text-[14px] leading-relaxed mt-2 sm:mt-3 max-w-[420px]">
+            Toma con drone para Universidad Santo Tomás. Planos cenitales y barrido aéreo del campus.
+          </p>
+        </div>
+      </article>
+
+      <!-- Side col col-5: stacked — alturas en proporción al video Santoto (~50/50) -->
+      <div class="col-span-12 lg:col-span-5 flex flex-col gap-4 lg:gap-6">
+        <!-- Videoclips -->
+        <article class="rounded-2xl overflow-hidden relative flex-1 min-h-[200px] flex flex-col justify-end" data-reveal>
+          <div class="absolute inset-0 placeholder warm"></div>
+          <div class="absolute inset-0" style="background:linear-gradient(to top, rgba(10,10,13,.92), transparent 65%)"></div>
+          <div class="relative p-6 z-10">
+            <div class="flex justify-between mb-3">
+              <span class="sec-index">02 · música</span>
+              <span class="tag">[ Anamórfico ]</span>
+            </div>
+            <h4 class="font-display text-cream leading-[0.95]" style="font-size:clamp(26px, 2.6vw, 38px);">
+              Videoclips <span class="font-serif-i accent-grad">con sangre</span>
+            </h4>
+          </div>
+        </article>
+
+        <!-- Foto fija -->
+        <article class="rounded-2xl overflow-hidden relative flex-1 min-h-[200px] flex flex-col justify-end" data-reveal style="transition-delay:.1s">
+          <div class="absolute inset-0 placeholder deep"></div>
+          <div class="absolute inset-0" style="background:linear-gradient(to top, rgba(10,10,13,.92), transparent 65%)"></div>
+          <div class="relative p-6 z-10">
+            <div class="flex justify-between mb-3">
+              <span class="sec-index">03 · fija</span>
+              <span class="tag">[ Portrait ]</span>
+            </div>
+            <h4 class="font-display text-cream leading-[0.95]" style="font-size:clamp(26px, 2.6vw, 38px);">
+              Foto fija &amp; <span class="font-serif-i accent-grad">retrato</span>
+            </h4>
+          </div>
+        </article>
+      </div>
+
+      <!-- Bottom row: 3 pieces -->
+      <article class="col-span-12 md:col-span-4 rounded-2xl overflow-hidden relative h-[280px] flex flex-col justify-end" data-reveal>
+        <div class="absolute inset-0 placeholder red"></div>
+        <div class="absolute inset-0" style="background:linear-gradient(to top, rgba(10,10,13,.94), transparent 60%)"></div>
+        <div class="relative p-6 z-10">
+          <div class="flex justify-between mb-3">
+            <span class="sec-index">04 · marca</span>
+            <span class="tag">[ Comercial ]</span>
+          </div>
+          <h4 class="font-display text-cream leading-[0.95]" style="font-size:clamp(24px, 2.4vw, 34px);">
+            Spots para <span class="font-serif-i accent-grad">marcas</span>
+          </h4>
+        </div>
+      </article>
+      <article class="col-span-12 md:col-span-4 rounded-2xl overflow-hidden relative h-[280px] flex flex-col justify-end" data-reveal style="transition-delay:.1s">
+        <div class="absolute inset-0 placeholder warm"></div>
+        <div class="absolute inset-0" style="background:linear-gradient(to top, rgba(10,10,13,.94), transparent 60%)"></div>
+        <div class="relative p-6 z-10">
+          <div class="flex justify-between mb-3">
+            <span class="sec-index">06 · eventos</span>
+            <span class="tag">[ Doc / live ]</span>
+          </div>
+          <h4 class="font-display text-cream leading-[0.95]" style="font-size:clamp(24px, 2.4vw, 34px);">
+            Eventos en <span class="font-serif-i accent-grad">vivo</span>
+          </h4>
+        </div>
+      </article>
+      <article class="col-span-12 md:col-span-4 rounded-2xl overflow-hidden relative h-[280px] flex flex-col justify-end" data-reveal style="transition-delay:.2s">
+        <div class="absolute inset-0 placeholder"></div>
+        <div class="absolute inset-0" style="background:linear-gradient(to top, rgba(10,10,13,.94), transparent 60%)"></div>
+        <div class="relative p-6 z-10">
+          <div class="flex justify-between mb-3">
+            <span class="sec-index">07 · post</span>
+            <span class="tag">[ DaVinci / color ]</span>
+          </div>
+          <h4 class="font-display text-cream leading-[0.95]" style="font-size:clamp(24px, 2.4vw, 34px);">
+            Corrección de <span class="font-serif-i accent-grad">color</span>
+          </h4>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ SERVICIOS -->
+<section id="servicios" class="relative py-24 lg:py-32 bg-ink-2 border-y border-line">
+  <div class="max-w-[1400px] mx-auto px-5 lg:px-10">
+    <div class="hr-fancy mb-14 lg:mb-20" data-reveal>
+      <span class="sec-index">— 02 / Servicios</span>
+      <span class="line"></span>
+      <span class="sec-index">Una sola firma</span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-6 lg:gap-10 items-end mb-16 lg:mb-20" data-reveal>
+      <h2 class="col-span-12 lg:col-span-8 font-display text-cream leading-[1.0]" style="font-size:clamp(40px, 6vw, 96px);">
+        Diez disciplinas,<br/>
+        <span class="font-serif-i accent-grad">un mismo ojo</span>.
+      </h2>
+      <p class="col-span-12 lg:col-span-4 text-cream-dim text-[15px] leading-relaxed">
+        Llamamos a un solo equipo y resolvemos todo: del guión al master final, de la foto al landing. No subcontratamos lo importante.
+      </p>
+    </div>
+
+    <!-- Grid 4×3 (de 10 servicios) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
+
+      <!-- 01 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal>
+        <div class="flex justify-between items-start">
+          <span class="sec-index">01</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Dirección de <span class="font-serif-i accent-grad">videoclips</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Conceptualización, dirección y realización de videos musicales con identidad.</p>
+        </div>
+      </article>
+
+      <!-- 02 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal style="transition-delay:.05s">
+        <div class="flex justify-between items-start">
+          <span class="sec-index">02</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Postproducción &amp; <span class="font-serif-i accent-grad">color</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Edición, corrección y look cinematográfico. Conform &amp; entrega master.</p>
+        </div>
+      </article>
+
+      <!-- 03 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal style="transition-delay:.10s">
+        <div class="flex justify-between items-start">
+          <span class="sec-index">03</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Sesiones <span class="font-serif-i accent-grad">fotográficas</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Portrait, producto, editorial. Dirección de arte incluida.</p>
+        </div>
+      </article>
+
+      <!-- 04 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal style="transition-delay:.15s">
+        <div class="flex justify-between items-start">
+          <span class="sec-index">04</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Registro &amp; <span class="font-serif-i accent-grad">eventos</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Cubrimiento foto + video de conciertos, festivales y eventos privados.</p>
+        </div>
+      </article>
+
+      <!-- 05 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal>
+        <div class="flex justify-between items-start">
+          <span class="sec-index">05</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Contenido <span class="font-serif-i accent-grad">comercial</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Spots y publicidad para marcas. De storyboard a entrega multi-formato.</p>
+        </div>
+      </article>
+
+      <!-- 06 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal style="transition-delay:.05s">
+        <div class="flex justify-between items-start">
+          <span class="sec-index">06</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Foto fija para <span class="font-serif-i accent-grad">proyectos</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Stills durante rodaje, BTS, key art y materiales de prensa.</p>
+        </div>
+      </article>
+
+      <!-- 07 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal style="transition-delay:.10s">
+        <div class="flex justify-between items-start">
+          <span class="sec-index">07</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Drone &amp; <span class="font-serif-i accent-grad">aéreas</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Tomas con dron 4K, planos cenitales y orbitales para todo tipo de pieza.</p>
+        </div>
+      </article>
+
+      <!-- 08 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal style="transition-delay:.15s">
+        <div class="flex justify-between items-start">
+          <span class="sec-index">08</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight"><span class="font-serif-i accent-grad">Fotogrametría</span> &amp; mapeo</div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Levantamientos aéreos, modelos 3D y ortomosaicos para arquitectura y predios.</p>
+        </div>
+      </article>
+
+      <!-- 09 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal>
+        <div class="flex justify-between items-start">
+          <span class="sec-index">09</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Diseño <span class="font-serif-i accent-grad">gráfico</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Identidad, piezas para redes, carátulas y artwork para lanzamientos.</p>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col" data-reveal style="transition-delay:.05s">
+        <div class="flex justify-between items-start">
+          <span class="sec-index">10</span>
+          <svg class="svc-arrow text-cream-faint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[20px] font-semibold mb-2 leading-tight">Landing pages &amp; <span class="font-serif-i accent-grad">web</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed">Páginas a medida para artistas, marcas y campañas. Como esta misma.</p>
+        </div>
+      </article>
+
+      <!-- 11 — colab/redes -->
+      <article class="svc-card rounded-2xl p-6 border border-line bg-ink h-[300px] flex flex-col sm:col-span-2" data-reveal style="transition-delay:.10s">
+        <div class="flex justify-between items-start">
+          <span class="sec-index">11</span>
+          <span class="tag tag-red">[ Incluido en todo paquete ]</span>
+        </div>
+        <div class="mt-auto">
+          <div class="text-[22px] font-semibold mb-2 leading-tight">Estrategia para <span class="font-serif-i accent-grad">redes</span></div>
+          <p class="text-[13px] text-cream-dim leading-relaxed max-w-[480px]">Cortes verticales para Reels &amp; TikTok, miniaturas para YouTube, copys y calendario de publicación. La pieza ya viene lista para subir.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ PROCESO -->
+<section id="proceso" class="relative py-24 lg:py-32">
+  <div class="max-w-[1400px] mx-auto px-5 lg:px-10">
+    <div class="hr-fancy mb-14 lg:mb-20" data-reveal>
+      <span class="sec-index">— 03 / Proceso</span>
+      <span class="line"></span>
+      <span class="sec-index">Cuatro pasos, cero sorpresas</span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-6 lg:gap-10 items-end mb-12" data-reveal>
+      <h2 class="col-span-12 lg:col-span-9 font-display text-cream leading-[1.02]" style="font-size:clamp(40px, 5.6vw, 88px);">
+        Trabajamos por <span class="font-serif-i accent-grad">etapas</span>.<br/>
+        Tú decides cuándo seguir.
+      </h2>
+    </div>
+
+    <!-- Steps -->
+    <div class="border-t border-line">
+
+      <div class="grid grid-cols-[60px_1fr] sm:grid-cols-[80px_1fr] gap-5 sm:gap-8 py-8 lg:py-10 border-b border-line" data-reveal>
+        <span class="step-num">01</span>
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h4 class="font-display text-cream leading-tight" style="font-size:clamp(24px, 2.6vw, 36px);">Conversación &amp; <span class="font-serif-i accent-grad">briefing</span></h4>
+            <span class="tag">— día 1-2</span>
+          </div>
+          <p class="text-cream-dim text-[14px] leading-relaxed max-w-[760px]">Una llamada de 40 minutos para entender el proyecto, presupuesto y plazos. Salimos con un brief firmado y propuesta de tratamiento.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-[60px_1fr] sm:grid-cols-[80px_1fr] gap-5 sm:gap-8 py-8 lg:py-10 border-b border-line" data-reveal>
+        <span class="step-num">02</span>
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h4 class="font-display text-cream leading-tight" style="font-size:clamp(24px, 2.6vw, 36px);">Preproducción &amp; <span class="font-serif-i accent-grad">tratamiento</span></h4>
+            <span class="tag">— día 3-7</span>
+          </div>
+          <p class="text-cream-dim text-[14px] leading-relaxed max-w-[760px]">Storyboards, moodboards, casting, locaciones, plan de rodaje. Te llega el documento maestro para aprobación antes de cualquier cámara.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-[60px_1fr] sm:grid-cols-[80px_1fr] gap-5 sm:gap-8 py-8 lg:py-10 border-b border-line" data-reveal>
+        <span class="step-num">03</span>
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h4 class="font-display text-cream leading-tight" style="font-size:clamp(24px, 2.6vw, 36px);">Rodaje &amp; <span class="font-serif-i accent-grad">captura</span></h4>
+            <span class="tag">— día 7-9</span>
+          </div>
+          <p class="text-cream-dim text-[14px] leading-relaxed max-w-[760px]">Cámara, luces, dron, foto fija — todo nuestro equipo en set. Tú llegas, ves monitor y opinas. Nosotros resolvemos.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-[60px_1fr] sm:grid-cols-[80px_1fr] gap-5 sm:gap-8 py-8 lg:py-10" data-reveal>
+        <span class="step-num">04</span>
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h4 class="font-display text-cream leading-tight" style="font-size:clamp(24px, 2.6vw, 36px);">Postproducción &amp; <span class="font-serif-i accent-grad">entrega</span></h4>
+            <span class="tag">— día 10-15</span>
+          </div>
+          <p class="text-cream-dim text-[14px] leading-relaxed max-w-[760px]">Edición, color, sonido, cortes verticales para redes y master final en 4K. Dos rondas de ajustes incluidas, sin letra chica.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ MANIFIESTO (sección crema) -->
+<section class="relative bg-cream py-24 lg:py-32 grain">
+  <div class="max-w-[1400px] mx-auto px-5 lg:px-10 relative z-10">
+    <div class="hr-fancy mb-14 lg:mb-20" style="--line: rgba(10,10,13,.12)" data-reveal>
+      <span class="sec-index" style="color:rgba(10,10,13,.45)">— 04 / Manifiesto</span>
+      <span class="line" style="background:rgba(10,10,13,.12)"></span>
+      <span class="sec-index" style="color:rgba(10,10,13,.45)">Por qué tercer ojo</span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-6 lg:gap-10" data-reveal>
+      <blockquote class="col-span-12 lg:col-span-10 font-display leading-[1.05] text-ink" style="font-size:clamp(34px, 5.2vw, 80px); color:#0a0a0d; text-wrap:pretty;">
+        No filmamos eventos. Filmamos lo que <span class="font-serif-i" style="color:#c8102e">queda</span> después del evento. La toma que el cliente no pidió pero que <span class="font-serif-i" style="color:#c8102e">recuerda</span> tres meses después.
+      </blockquote>
+      <div class="col-span-12 lg:col-span-2 lg:pl-6 lg:border-l" style="border-color:rgba(10,10,13,.15)">
+        <div class="font-mono-label" style="color:rgba(10,10,13,.45)">— Equipo Tercer Ojo</div>
+        <div class="font-mono-label mt-2" style="color:rgba(10,10,13,.45)">2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ CONTACTO -->
+<section id="contacto" class="relative py-24 lg:py-32 overflow-hidden">
+  <!-- Decoración -->
+  <div class="hidden lg:block absolute -left-[160px] -bottom-[120px] w-[520px] h-[520px] pointer-events-none opacity-[0.15]">
+    <div class="hex-rotate w-full h-full" style="animation-direction:reverse">
+      <svg viewBox="0 0 200 200" fill="none" class="w-full h-full">
+        <g stroke="#e10b1c" stroke-width="0.8" fill="none">
+          <polygon points="100,8 175,52 175,148 100,192 25,148 25,52" />
+          <polygon points="100,28 158,62 158,138 100,172 42,138 42,62" />
+          <polygon points="100,48 140,72 140,128 100,152 60,128 60,72" />
+        </g>
+        <circle cx="100" cy="100" r="6" fill="#e10b1c"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="relative z-10 max-w-[1400px] mx-auto px-5 lg:px-10">
+    <div class="hr-fancy mb-14 lg:mb-20" data-reveal>
+      <span class="sec-index">— 05 / Contacto</span>
+      <span class="line"></span>
+      <span class="sec-index">Cuéntanos qué tienes en mente</span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-6 lg:gap-10 items-start">
+      <!-- Heading -->
+      <div class="col-span-12 lg:col-span-7" data-reveal>
+        <h2 class="font-display text-cream leading-[0.95]" style="font-size:clamp(44px, 7vw, 132px);">
+          Hagamos algo<br/>
+          <span class="font-serif-i accent-grad">memorable</span>.
+        </h2>
+        <p class="text-cream-dim text-[15px] leading-relaxed mt-8 max-w-[480px]">
+          Cotizaciones por correo o WhatsApp. Respondemos en menos de 24h hábiles. Si es urgente, dilo y movemos agenda.
+        </p>
+      </div>
+
+      <!-- Contact cards -->
+      <div class="col-span-12 lg:col-span-5 flex flex-col gap-4" data-reveal style="transition-delay:.1s">
+
+        <!-- Email card -->
+        <a href="mailto:tercerojoproducciones4@gmail.com" class="group rounded-2xl border border-line p-6 bg-ink-2 hover:border-line-strong transition-all hover:-translate-y-0.5 block">
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="sec-index">→ Correo</span>
+                <span class="tag tag-red">[ Cotizaciones ]</span>
+              </div>
+              <div class="font-display text-cream leading-tight break-all" style="font-size:clamp(20px, 2.2vw, 28px);">
+                tercerojoproducciones4<wbr/>@gmail.com
+              </div>
+              <p class="text-cream-faint text-[12px] mt-3">Click para abrir tu cliente de correo</p>
+            </div>
+            <svg class="text-cream-faint group-hover:text-[#ff2a3d] group-hover:translate-x-1 group-hover:-translate-y-1 transition-all flex-shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </div>
+        </a>
+
+        <!-- WhatsApp card — PLACEHOLDER -->
+        <!-- ───────────────────────────────────────────────────────────────
+             EDITAR: reemplazar href="#whatsapp" por el link real:
+             https://wa.me/57XXXXXXXXXX  (sin "+" ni espacios)
+             y borrar el bloque "próximamente". 
+             ─────────────────────────────────────────────────────────────── -->
+        <a href="#whatsapp" data-editable="whatsapp-link" class="group rounded-2xl border border-dashed border-line-strong p-6 bg-ink-2 hover:border-[#ff2a3d]/40 transition-all hover:-translate-y-0.5 block relative">
+          <div class="absolute top-3 right-3">
+            <span class="tag tag-red text-[9px]" style="letter-spacing:.2em">[ pendiente ]</span>
+          </div>
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="sec-index">→ WhatsApp</span>
+                <span class="tag">[ Respuesta rápida ]</span>
+              </div>
+              <div class="font-display text-cream-dim leading-tight" style="font-size:clamp(20px, 2.2vw, 28px);">
+                <span class="font-serif-i accent-grad">próximamente</span> · línea directa
+              </div>
+              <p class="text-cream-faint text-[12px] mt-3">Estamos activando el número. Mientras tanto, escríbenos por correo.</p>
+            </div>
+            <svg class="text-cream-faint flex-shrink-0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.5 3.5A11 11 0 003.6 17.3L2 22l4.8-1.5A11 11 0 1020.5 3.5z"/><path d="M8 11.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-2-1.5.5-2-2 .5-1.5-2-2L6.5 10c0 0 0 1.5 1.5 1.5z"/></svg>
+          </div>
+        </a>
+
+        <!-- Social -->
+        <div class="rounded-2xl border border-line p-6 bg-ink-2">
+          <div class="sec-index mb-4">→ Redes</div>
+          <div class="grid grid-cols-2 gap-3">
+            <a href="https://www.facebook.com/people/Tercer-ojo-producciones/61590228456142/" target="_blank" rel="noopener" class="flex items-center justify-between gap-2 px-4 py-3 rounded-xl border border-line hover:border-line-strong hover:bg-ink-3 transition-all">
+              <span class="text-[13px] font-semibold">Facebook</span>
+              <span class="tag tag-red text-[9px]">[ activo ]</span>
+            </a>
+            <button disabled class="flex items-center justify-between gap-2 px-4 py-3 rounded-xl border border-dashed border-line text-left opacity-70">
+              <span class="text-[13px] font-semibold text-cream-dim">Instagram</span>
+              <span class="tag text-[9px]">[ pronto ]</span>
+            </button>
+            <button disabled class="flex items-center justify-between gap-2 px-4 py-3 rounded-xl border border-dashed border-line text-left opacity-70">
+              <span class="text-[13px] font-semibold text-cream-dim">TikTok</span>
+              <span class="tag text-[9px]">[ pronto ]</span>
+            </button>
+            <button disabled class="flex items-center justify-between gap-2 px-4 py-3 rounded-xl border border-dashed border-line text-left opacity-70">
+              <span class="text-[13px] font-semibold text-cream-dim">YouTube</span>
+              <span class="tag text-[9px]">[ pronto ]</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════ FOOTER -->
+<footer class="relative pt-20 pb-10 border-t border-line overflow-hidden">
+  <div class="max-w-[1400px] mx-auto px-5 lg:px-10">
+
+    <div class="grid grid-cols-12 gap-6 mb-16">
+      <div class="col-span-12 lg:col-span-4">
+        <div class="flex items-center gap-3 mb-5">
+          <svg width="34" height="34" viewBox="0 0 100 100" fill="none">
+            <g stroke="#e10b1c" stroke-width="3" fill="none">
+              <polygon points="50,8 88,30 88,70 50,92 12,70 12,30" />
+              <polygon points="50,22 76,36 76,64 50,78 24,64 24,36" />
+              <polygon points="50,36 64,42 64,58 50,64 36,58 36,42" />
+            </g>
+            <circle cx="50" cy="50" r="6" fill="#e10b1c"/>
+            <circle cx="50" cy="50" r="2" fill="#0a0a0d"/>
+          </svg>
+          <div class="font-display text-[18px]">Tercer Ojo<span class="font-serif-i accent-grad text-[19px] ml-0.5">.producciones</span></div>
+        </div>
+        <p class="text-cream-dim text-[13px] leading-relaxed max-w-[320px]">Casa productora de dirección, cinematografía, postproducción y diseño. Colombia. Disponible para proyectos 2026.</p>
+      </div>
+
+      <div class="col-span-6 lg:col-span-2">
+        <div class="sec-index mb-4">Trabajo</div>
+        <ul class="space-y-2.5 text-[13px] text-cream-dim">
+          <li><a href="#trabajo" class="link-hover hover:text-cream">Videoclips</a></li>
+          <li><a href="#trabajo" class="link-hover hover:text-cream">Comercial</a></li>
+          <li><a href="#trabajo" class="link-hover hover:text-cream">Aéreas</a></li>
+          <li><a href="#trabajo" class="link-hover hover:text-cream">Eventos</a></li>
+        </ul>
+      </div>
+
+      <div class="col-span-6 lg:col-span-2">
+        <div class="sec-index mb-4">Estudio</div>
+        <ul class="space-y-2.5 text-[13px] text-cream-dim">
+          <li><a href="#servicios" class="link-hover hover:text-cream">Servicios</a></li>
+          <li><a href="#proceso" class="link-hover hover:text-cream">Proceso</a></li>
+          <li><a href="#contacto" class="link-hover hover:text-cream">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="col-span-12 lg:col-span-4">
+        <div class="sec-index mb-4">Contacto</div>
+        <a href="mailto:tercerojoproducciones4@gmail.com" class="block font-display text-cream text-[18px] mb-3 link-hover">tercerojoproducciones4<wbr/>@gmail.com</a>
+        <div class="text-cream-dim text-[13px] mb-4">
+          WhatsApp · <span class="font-serif-i accent-grad">próximamente</span>
+        </div>
+        <a href="#contacto" class="btn-red rounded-full px-5 py-2.5 text-[12px] font-semibold inline-flex items-center gap-2 cta-arrow">
+          Iniciar proyecto
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Wordmark gigante -->
+    <div class="font-display leading-[0.78] tracking-[-0.06em] flex items-end justify-center text-cream py-6 select-none" style="font-size:clamp(86px, 19vw, 300px);">
+      <span>tercer</span>
+      <span class="ml-[0.08em] mr-[0.08em]">ojo</span>
+      <span class="inline-block brand-grad-bg rounded-full" style="width:.18em;height:.18em;margin-bottom:.04em" aria-hidden="true"></span>
+    </div>
+
+    <!-- Bottom strip -->
+    <div class="flex flex-wrap items-center justify-between gap-4 pt-8 mt-6 border-t border-line">
+      <div class="font-mono-label text-cream-faint">© 2026 Tercer Ojo Producciones · Todos los derechos reservados</div>
+      <div class="font-mono-label text-cream-faint">Maqueta · v1.0</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('[data-reveal]').forEach(el=>io.observe(el));
+
+  // Safety net: if IO is throttled (hidden iframe, deferred tab) make sure
+  // nothing stays permanently invisible.
+  setTimeout(()=>{
+    document.querySelectorAll('[data-reveal]:not(.in)').forEach(el=>el.classList.add('in'));
+  }, 1500);
+
+  // BTS video — hover to play muted, click button to play with audio
+  const bts = document.getElementById('bts-video');
+  const btsBtn = document.getElementById('bts-play');
+  const btsLabel = document.getElementById('bts-play-label');
+  const btsWrap = bts.closest('.video-frame');
+  let btsAudioOn = false;
+
+  btsWrap.addEventListener('mouseenter', ()=>{ if(!btsAudioOn){ bts.play().catch(()=>{}); } });
+  btsWrap.addEventListener('mouseleave', ()=>{ if(!btsAudioOn){ bts.pause(); bts.currentTime = 0; } });
+
+  btsBtn.addEventListener('click', (e)=>{
+    e.preventDefault();
+    e.stopPropagation();
+    if(!btsAudioOn){
+      bts.muted = false;
+      bts.play().catch(()=>{});
+      btsAudioOn = true;
+      btsLabel.textContent = 'Silenciar';
+    } else {
+      bts.muted = true;
+      bts.pause();
+      bts.currentTime = 0;
+      btsAudioOn = false;
+      btsLabel.textContent = 'Reproducir';
+    }
+  });
+</script>
+
+</body>
+</html>
